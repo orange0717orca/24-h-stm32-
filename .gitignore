@@ -1,0 +1,39 @@
+# 编译产物
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+
+# IDE 临时文件
+*.uvguix.*
+*.uvoptx.bak
+*.uvprojx.bak
+keilkill.bat
+
+# VS Code 本地配置（保留模板文件）
+.vscode/c_cpp_properties.json
+.vscode/uv4.log
+.vscode/uv4.log.lock
+
+# 系统文件
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# 原 zip 包
+*.zip
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Claude 配置
+.claude/
